@@ -21,4 +21,4 @@
 1. Nyisson meg egy parancssort, ahol használhatja a `git` parancsot. Például egy Git Bash-t.
 2. Navigáljon be egy mappába, ahova telepíteni szeretné a ````````cd```````` paranccsal!
 3. Írja be az alábbi parancsot: ````````git clone https://github.com/Winizsol/ViruslessAV````````
-4. A kijelölt mappában megtalálható egy ViruslessAV-Alpha mappa, ahova telepítésre került a Virusless AntiVirus Alpha szoftver a Visual Studio projekt fájljaival. A telepítéshez navigáljon a ````````Debug```````` mappába és a Virusless AntiVirus Alpha futtatásához indítsa el a ````````Virusless AntiVirus.exe```````` fájlt.
+4. A kijelölt mappában megtalálható egy ViruslessAV-Alpha mappa, ahova telepítésre került a Virusless AntiVirus Alpha szoftver a Visual Studio projekt fájljaival. A telepítéshez navigáljon a ````````bin/Debug```````` mappába és a Virusless AntiVirus Alpha futtatásához indítsa el a ````````Virusless AntiVirus.exe```````` fájlt.
