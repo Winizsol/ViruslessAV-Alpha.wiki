@@ -13,7 +13,7 @@
 9. Internetkapcsolat
 ### Ajánlott rendszerkövetelmények
 1. legalább 1 GB RAM
-2. legalább 2 GB szabad merevlemez-terület
+2. legalább 2.25 GB szabad merevlemez-terület
 3. legalább 1.5 Ghz-es kétmagos processzor
 4. legalább Windows 7 SP1 operációs rendszer
 5. legalább Microsoft .NET keretrendszer 4.5.2
