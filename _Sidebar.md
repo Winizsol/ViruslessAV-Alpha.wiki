@@ -1,0 +1,1 @@
+Amennyiben valamilyen kérdése vagy problémája akadna, akkor az `Issues` lapon felteheti!
